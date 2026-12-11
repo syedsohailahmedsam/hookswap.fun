@@ -1,5 +1,7 @@
-// Seed pair allowlist
-const { ethers } = require("hardhat");
+/**
+ * Seed pair allowlist for factories / routers
+ */
+const hre = require("hardhat");
 
 async function main() {
   console.log("Seeding pair allowlist...");
