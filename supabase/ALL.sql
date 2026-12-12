@@ -1,5 +1,9 @@
 -- Combined Supabase migrations for HookSwap
--- Run against your Supabase SQL editor
+-- Prefer running numbered files 001, 003, 004, 005, 006 in order.
+-- This file is a convenience concatenation reference.
 
--- Placeholder: full schema is in the individual 001-006 SQL files in the original source.
--- Tables typically include: token_slugs, site_options, storage buckets, nft_income_listings, app_kv
+\i 001_token_slugs.sql
+\i 003_site_options.sql
+\i 004_storage.sql
+\i 005_nft_income_listings.sql
+\i 006_app_kv.sql

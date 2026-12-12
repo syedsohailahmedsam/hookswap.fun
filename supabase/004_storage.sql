@@ -1,0 +1,3 @@
+-- HookSwap: storage buckets for images / metadata
+-- Configure buckets in Supabase dashboard or via storage policies.
+-- Typical bucket: token-images (public read)
