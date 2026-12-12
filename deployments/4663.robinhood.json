@@ -1,0 +1,15 @@
+{
+  "chainId": 4663,
+  "network": "robinhood",
+  "deployedAt": "2026-08-17T11:29:47.918Z",
+  "addresses": {
+    "TokenFactory": "0xDaa82a27c84eA94514f2F2316FA1caAcc630875B",
+    "InstantV3Factory": "0xFc806596A41a20233C4bCd9FaeD591FB521625e5",
+    "InstantV4Factory": "0xA631c378c39d2eB98b9e050fD63B44706Ad56bfF",
+    "HookFactory": "0x20DC85d8e4643dc707Ca00F3B10D009B2bD4A535",
+    "FeeTakingRouter": "0x5a4DACe565668E4EFDC2E0fa399Ecb1f478FF205",
+    "HookMarketplace": "0x2DE5aCc271B06018C06b4D88E6F38Cec5B3073aD",
+    "HookNFT": "0x3A07eE9E28830dB10Efd462e33bCc795D08Ae5e8",
+    "NFTIncomeMarket": "0xBf8450Ed421BB3e989e895641C8dA7BB620B9c4b"
+  }
+}
